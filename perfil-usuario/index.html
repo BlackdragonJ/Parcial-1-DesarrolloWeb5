@@ -5,13 +5,13 @@
         <title>Perfil de Usuario</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
-        <link rel="stylesheet" href="css/styless.css" />
+        <link rel="stylesheet" href="css/styles.css" />
     </head>
 
         <header class="py-4 bg-light">
             <div class="container">
-                <h1 class="mb-0 seccion-titulo">Bienvenido</h1>
-            </div>
+                <button class="" onclick="alert('Bienvenido a mi perfil, espero te parezca interesante...')"><h1 class="mb-0 seccion-titulo">Tocame</h1></button>
+            </div><br><br><br>
         </header>
 
     <body>
@@ -43,9 +43,8 @@
 
                     <form id="form-agregar" class="row g-2 align-items-center" novalidate>
                         <div class="col-12 col-sm">
-                        <label for="nuevo-rasgo" class="visually-hidden">Nuevo rasgo</label>
+                        <label for="nuevo-rasgo" class="visually-hidden">Nuevo dato interesante</label>
                         <input id="nuevo-rasgo" type="text" class="form-control form-control-sm" placeholder="Agregar rasgo..." />
-                        <div class="invalid-feedback">Escribe un rasgo para agregar.</div>
                         </div>
                         <div class="col-12 col-sm-auto">
                         <button id="btn-agregar" class="btn btn-success btn-sm" type="submit">Agregar a la tabla</button>
@@ -53,7 +52,7 @@
                     </form>
 
                     <hr class="my-4">
-
+<br><br><br>
                     <div class="d-flex flex-wrap gap-2 align-items-center">
                         <button id="btn-api" class="btn btn-primary btn-sm">Consultar API</button>
                         <span id="estado-api" class="text-secondary small"></span>

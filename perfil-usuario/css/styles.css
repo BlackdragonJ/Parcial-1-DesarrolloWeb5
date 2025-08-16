@@ -1,24 +1,31 @@
-:root {
-  --color-principal: #0d6efd;    
-  --color-fondo-suave: #f8f9fa;  
-  --color-texto: #212529;         
+:root{
+  --azul: #0d6efd;
+  --fondo: #f8f9fa;
+  --borde: #e5e7eb;
 }
 
-body {
-  background: var(--color-fondo1);
-  color: var(--color-texto);
-  font-family: Arial, Helvetica, sans-serif;
+body{
+  background: var(--fondo);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #212529;
   margin: 0;
-  padding: 0;
+  align-items: center;
 }
 
-.contenedor-perfil {
-  display: grid;
-  grid-template-columns: 1fr 1.3fr;
-  gap: 1.5rem;
+.tarjeta-perfil{
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.06);
+  animation: aparecer .35s ease;
+  transition: transform .2s ease, box-shadow .2s ease; 
 }
-@media (max-width: 992px) {
-  .contenedor-perfil {
-    grid-template-columns: 1fr;
-  }
+.tarjeta-perfil:hover{ 
+  transform: translateY(-2px);
+  box-shadow: 0 14px 40px rgba(0,0,0,.09);
+}
+
+@keyframes aparecer{
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
