@@ -29,3 +29,37 @@ body{
   from { opacity: 0; transform: translateY(6px); }
   to   { opacity: 1; transform: translateY(0); }
 }
+
+.titulo-principal{
+  position: relative;
+  padding-left: 12px;
+  margin: 0;
+}
+.titulo-principal::before{ 
+  content: "";
+  position: absolute;
+  left: 0; top: 50%;
+  transform: translateY(-50%);
+  width: 6px; height: 70%;
+  background: var(--azul);
+  border-radius: 3px;
+}
+
+.lista-gustos{
+  margin: 0 0 .5rem 1.2rem;
+}
+.lista-gustos li{ margin-bottom: .25rem; }
+
+.tabla-bonita thead th{
+  background: #eef2ff;
+  border-bottom: 2px solid #dbe2ff;
+}
+.tabla-bonita tbody tr:hover{
+  background: #fafbff;
+}
+
+input:focus{
+  outline: none;
+  border-color: var(--azul) !important;
+  box-shadow: 0 0 0 .2rem rgba(13,110,253,.25);
+}
