@@ -10,16 +10,58 @@
 
         <header class="py-4 bg-light">
             <div class="container">
-                <h1 class="mb-0 seccion-titulo">Bienvenido </h1>
+                <h1 class="mb-0 seccion-titulo">Bienvenido</h1>
             </div>
         </header>
 
     <body>
-        <div class="container my-4">
-            <button class="opciones" id="Api" title="Consultar API">API</button>
-            <button class="opciones" id="Perfil" title="Ver perfil">Perfil</button>
-            <button class="opciones" id="Insertar" title="Insertar datos">Insertar</button>
-            <!-- cambiar esos nombres -->
+        <div class="container my-4" style="max-width: 820px;">
+            <section class="tarjeta-perfil p-4">
+                    <h1 class="titulo-principal mb-2">Julio Rodríguez</h1>
+
+                    <h2 class="h6 text-muted mb-3">Algo interesante sobre mi es que me gusta la ciberseguridad, obviamente soy curioso y autodidacta, nunca me gusta pedir ayuda y en serio me gusta mucho la musica metal, rock y sus deribados, y me encanta hacer covers en mi bateria acustica Mapex.</h2>
+
+                    <h3 class="h6">Mis gustos</h3>
+                    <ul class="lista-gustos mb-3">
+                        <li>Música</li>
+                        <li>Videojuegos</li>
+                        <li>Tocar la batería</li>
+                    </ul>
+
+                    <div class="table-responsive">
+                        <table id="tabla-rasgos" class="table table-sm tabla-bonita mb-3">
+                        <thead>
+                            <tr><th>Rasgo</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Callado</td></tr>
+                            <tr><td>Aburrido</td></tr>
+                            <tr><td>Alocado</td></tr>
+                        </tbody>
+                        </table>
+                    </div>
+
+                    <form id="form-agregar" class="row g-2 align-items-center" novalidate>
+                        <div class="col-12 col-sm">
+                        <label for="nuevo-rasgo" class="visually-hidden">Nuevo rasgo</label>
+                        <input id="nuevo-rasgo" type="text" class="form-control form-control-sm" placeholder="Agregar rasgo..." />
+                        <div class="invalid-feedback">Escribe un rasgo para agregar.</div>
+                        </div>
+                        <div class="col-12 col-sm-auto">
+                        <button id="btn-agregar" class="btn btn-success btn-sm" type="submit">Agregar a la tabla</button>
+                        </div>
+                    </form>
+
+                    <hr class="my-4">
+
+                    <div class="d-flex flex-wrap gap-2 align-items-center">
+                        <button id="btn-api" class="btn btn-primary btn-sm">Consultar API</button>
+                        <span id="estado-api" class="text-secondary small"></span>
+                    </div>
+                    <div id="resultado-api" class="alert alert-light border mt-2 mb-0 small" role="status">
+                        Aquí se mostrará el resultado del API…
+                    </div>
+            </section>
         </div>
     </body>
 
