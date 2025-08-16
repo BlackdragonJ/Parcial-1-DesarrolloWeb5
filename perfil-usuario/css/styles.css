@@ -45,6 +45,14 @@ body{
   border-radius: 3px;
 }
 
+.foto-perfil{
+  transition: transform .25s ease; 
+  border-radius: 50%;
+  border: 2px solid var(--borde);
+}
+.foto-perfil:hover{              
+  transform: scale(1.1);
+}
 .lista-gustos{
   margin: 0 0 .5rem 1.2rem;
 }

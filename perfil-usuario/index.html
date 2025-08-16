@@ -4,9 +4,11 @@
         <meta charset="UTF-8" />
         <title>Perfil de Usuario</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+        <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
         <link rel="stylesheet" href="css/styles.css" />
     </head>
+
+    <body>
 
         <header class="py-4 bg-light">
             <div class="container">
@@ -14,12 +16,18 @@
             </div><br><br><br>
         </header>
 
-    <body>
         <div class="container my-4" style="max-width: 820px;">
             <section class="tarjeta-perfil p-4">
+                    <div class="text-center mb-3">
+                        <img src="profile.jpg" alt="Foto de perfil" class="foto-perfil" width="140" height="140" />
+                    </div>
                     <h1 class="titulo-principal mb-2">Julio Rodríguez</h1>
 
                     <h2 class="h6 text-muted mb-3">Algo interesante sobre mi es que me gusta la ciberseguridad, obviamente soy curioso y autodidacta, nunca me gusta pedir ayuda y en serio me gusta mucho la musica metal, rock y sus deribados, y me encanta hacer covers en mi bateria acustica Mapex.</h2>
+
+                            <div class="mb-3">
+                                <button id="btn-color" class="btn btn-outline-secondary btn-sm">Cambiar color de la tarjeta</button>
+                            </div>
 
                     <h3 class="h6">Mis gustos</h3>
                     <ul class="lista-gustos mb-3">
@@ -57,8 +65,7 @@
             </section>
         </div>
     </body>
-
-<script src="js/script.js"></script>
 <script src="js/jquery-3.7.1.min.js"></script>
 <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
 </html>
